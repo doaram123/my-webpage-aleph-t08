@@ -1,0 +1,16 @@
+{
+  "name": "my-webpage-aleph-t08",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "mkdir -p public && cp index.html passkey.js public/"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "13.3.0",
+    "@supabase/supabase-js": "2.89.0"
+  }
+}
